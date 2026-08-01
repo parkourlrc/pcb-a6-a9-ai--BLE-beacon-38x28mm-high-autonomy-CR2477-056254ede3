@@ -19,8 +19,8 @@ Built for long-term autonomous deployment (up to 7+ years on a coin cell) and in
 ---
 
 ## Visuals
-![Schematic](./images/beacon_schematic_v2.png)
 ![PCB Layout](./images/beacon_single_v2_pcb.png)
+![Schematic](./images/beacon_schematic_v2.png)
 ![3D Render Front](./images/beacon_single_v2_3D_view.png)
 ![3D Render Back](./images/beacon_single_v2_3D_view_back.png)
 
